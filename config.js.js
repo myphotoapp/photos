@@ -1,5 +1,5 @@
 window.CHITRO_CONFIG = {
-  encodedToken: "Z2hwX29XSmJ0S1Iwc3hwQXNXMkc2ZFlHOWN0a1JFYzNPZTQ1VzczNQ==",
+  encodedToken: "Z2hwX29WV25QZHkwRHFZMW9HbDVhbHZBcjBpRkM3WGRyWDFFc3M1VQ==",
   owner: "myphotoapp",
   repo: "photos",
   branch: "main",
